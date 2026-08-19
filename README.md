@@ -16,7 +16,7 @@ The project uses relational database concepts and SQL queries to generate busine
 - Analyze payroll information
 - Generate business insights using SQL
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - MySQL
 - SQL
